@@ -1,0 +1,8 @@
+package vars
+
+var (
+	// Version TODO
+	Version string
+	// Debug TODO
+	Debug bool
+)
